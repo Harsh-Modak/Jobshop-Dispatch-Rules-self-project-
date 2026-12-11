@@ -2,7 +2,7 @@
 
 A SimPy discrete-event study of how dispatching rules behave when machines break down, rush orders arrive and processing
 times are only known approximately. All inputs are synthetic. Results describe the model, not any real shop.
-Full write-up: REPORT.md. Chart: frontier.png.
+The full write-up is in [REPORT.md](REPORT.md), the background reading is in [SOURCES.md](SOURCES.md), and the main chart is [frontier.png](frontier.png).
 
 ## Run it
 `pip install -r requirements.txt`, then `python -m pytest -q` (seconds) and `python3 validate.py && python3 validate_spt.py`.
