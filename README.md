@@ -1,3 +1,5 @@
+Name : Harsh Modak
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USER/jobshop-dispatch-rules/blob/main/jobshop_colab.ipynb)
 # Dispatch rules in a synthetic job shop: breakdowns, rush orders, noisy estimates
 
 A SimPy discrete-event study of how dispatching rules behave when machines break down, rush orders arrive and processing
