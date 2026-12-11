@@ -1,0 +1,6 @@
+simpy>=4.1
+numpy
+pandas
+scipy
+matplotlib
+pytest

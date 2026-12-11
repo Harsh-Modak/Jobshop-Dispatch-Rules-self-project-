@@ -1,0 +1,6 @@
+none    LIN_mix   max   38.7  mean 1.05  | aging frontier at same max: 1.15  -> learned is +9.0% lower mean tardiness
+none    LIN_mean  max   93.9  mean 1.03  | aging frontier at same max: 1.07  -> learned is +3.8% lower mean tardiness
+mtbf40  LIN_mix   max   56.4  mean 4.03  | aging frontier at same max: 4.32  -> learned is +6.5% lower mean tardiness
+mtbf40  LIN_mean  max  150.2  mean 3.29  | aging frontier at same max: 3.34  -> learned is +1.4% lower mean tardiness
+mtbf20  LIN_mix   max   62.2  mean 6.39  | aging frontier at same max: 6.95  -> learned is +8.0% lower mean tardiness
+mtbf20  LIN_mean  max  163.3  mean 5.07  | aging frontier at same max: 5.10  -> learned is +0.6% lower mean tardiness

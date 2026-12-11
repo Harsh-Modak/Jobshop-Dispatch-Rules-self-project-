@@ -1,0 +1,14 @@
+FIFO   expected ABC got ABC ok
+SPT    expected BCA got BCA ok
+EDD    expected ACB got ACB ok
+SLACK  expected ACB got ACB ok
+CR     {}                               expected ACB got ACB ok
+AGE    {'age_alpha': 0.0}               expected BCA got BCA ok
+AGE    {'age_alpha': 2.0}               expected BAC got BAC ok
+LIN    {'weights': (0, 0, 1, 0, 0)}     expected ACB got ACB ok
+LIN    {'weights': (0, 0, 0, -1, 0)}    expected ABC got ABC ok
+FIFO   rush B first: got BAC ok
+SPT    rush B first: got BCA ok
+EDD    rush B first: got BAC ok
+SLACK  rush B first: got BAC ok
+ALL PASS

@@ -1,0 +1,65 @@
+Runs per cell: [40]
+
+=== T1  Mean tardiness (h), layout A, 10% rush, no rush priority, perfect estimates ===
+breakdown  FIFO  SPT  EDD  SLACK  SPT_minus_EDD   hw verdict  pct_tardy_SPT  pct_tardy_EDD
+     none  1.49 0.90 1.37   1.56          -0.47 0.14    SPT<          14.13          31.06
+   mtbf40  5.48 3.18 5.39   5.64          -2.22 0.41    SPT<          31.65          57.90
+   mtbf20  8.15 4.88 8.05   8.34          -3.17 0.41    SPT<          43.21          70.39
+
+=== T2  Does SPT's lead survive noisy time estimates? (layout A, 10% rush, no priority) ===
+breakdown  est_sigma  FIFO  EDD  SPT  SLACK  SPT_minus_EDD   hw verdict  SLACK_minus_EDD  hw2
+     none       0.00  1.49 1.37 0.90   1.56          -0.47 0.16    SPT<             0.19 0.03
+     none       0.25  1.49 1.37 0.96   1.57          -0.41 0.15    SPT<             0.20 0.03
+     none       0.50  1.49 1.37 1.10   1.60          -0.27 0.13    SPT<             0.23 0.03
+   mtbf40       0.00  5.48 5.39 3.18   5.64          -2.22 0.48    SPT<             0.24 0.05
+   mtbf40       0.25  5.48 5.39 3.32   5.66          -2.07 0.45    SPT<             0.26 0.07
+   mtbf40       0.50  5.48 5.39 3.63   5.70          -1.76 0.40    SPT<             0.30 0.06
+   mtbf20       0.00  8.15 8.05 4.88   8.34          -3.17 0.48    SPT<             0.29 0.05
+   mtbf20       0.25  8.15 8.05 5.08   8.37          -2.96 0.46    SPT<             0.33 0.06
+   mtbf20       0.50  8.15 8.05 5.50   8.39          -2.55 0.39    SPT<             0.34 0.07
+
+=== T3  Rush priority effect, 20% rush (h), difference vs no priority, Bonferroni 95% half-width (m=24) ===
+breakdown rule policy  rush_base  rush_delta  rush_hw  normal_base  normal_delta  normal_hw  all_base  all_delta  all_hw
+     none  SPT  local       1.89       -1.11     0.25         0.79          0.29       0.09      1.01       0.01    0.03
+     none  SPT  route       1.89       -1.27     0.26         0.79          0.32       0.09      1.01      -0.00    0.03
+     none  EDD  local       1.87       -1.18     0.32         1.46          0.33       0.09      1.54       0.03    0.02
+     none  EDD  route       1.87       -1.24     0.32         1.46          0.35       0.09      1.54       0.03    0.02
+   mtbf40  SPT  local       4.95       -2.17     0.41         2.99          0.76       0.18      3.38       0.18    0.07
+   mtbf40  SPT  route       4.95       -2.70     0.43         2.99          0.96       0.19      3.38       0.23    0.07
+   mtbf40  EDD  local       6.26       -3.36     0.77         5.52          0.88       0.22      5.67       0.03    0.04
+   mtbf40  EDD  route       6.26       -3.92     0.79         5.52          1.00       0.24      5.67       0.02    0.07
+   mtbf20  SPT  local       7.33       -2.67     0.43         4.58          1.00       0.16      5.13       0.27    0.06
+   mtbf20  SPT  route       7.33       -3.57     0.45         4.58          1.40       0.20      5.13       0.41    0.09
+   mtbf20  EDD  local       9.30       -4.25     0.78         8.16          1.10       0.22      8.39       0.03    0.06
+   mtbf20  EDD  route       9.30       -5.34     0.81         8.16          1.37       0.28      8.39       0.03    0.13
+
+=== T4  Layout B (5 machines, 4 routes), 10% rush, no priority ===
+breakdown  est_sigma  FIFO  EDD  SPT  SLACK  SPT_minus_EDD   hw verdict
+     none        0.0  1.15 1.02 0.73   1.20          -0.29 0.08    SPT<
+     none        0.5  1.15 1.02 0.87   1.23          -0.15 0.06    SPT<
+   mtbf40        0.0  4.45 4.27 2.65   4.55          -1.62 0.43    SPT<
+   mtbf40        0.5  4.45 4.27 3.02   4.58          -1.26 0.37    SPT<
+   mtbf20        0.0  7.65 7.43 4.46   7.77          -2.97 0.64    SPT<
+   mtbf20        0.5  7.65 7.43 4.99   7.83          -2.44 0.57    SPT<
+
+=== Best rule on mean tardiness by condition (layout A, perfect estimates) ===
+none    rush 0.0 none  : SPT < EDD < FIFO < SLACK   (0.79, 1.22)
+none    rush 0.1 none  : SPT < EDD < FIFO < SLACK   (0.90, 1.37)
+none    rush 0.1 route : SPT < EDD < FIFO < SLACK   (0.89, 1.39)
+none    rush 0.2 none  : SPT < EDD < FIFO < SLACK   (1.01, 1.54)
+none    rush 0.2 route : SPT < EDD < FIFO < SLACK   (1.01, 1.57)
+mtbf40  rush 0.0 none  : SPT < EDD < FIFO < SLACK   (2.97, 5.12)
+mtbf40  rush 0.1 none  : SPT < EDD < FIFO < SLACK   (3.18, 5.39)
+mtbf40  rush 0.1 route : SPT < EDD < FIFO < SLACK   (3.29, 5.39)
+mtbf40  rush 0.2 none  : SPT < EDD < FIFO < SLACK   (3.38, 5.67)
+mtbf40  rush 0.2 route : SPT < EDD < FIFO < SLACK   (3.61, 5.69)
+mtbf20  rush 0.0 none  : SPT < EDD < FIFO < SLACK   (4.61, 7.69)
+mtbf20  rush 0.1 none  : SPT < EDD < FIFO < SLACK   (4.88, 8.05)
+mtbf20  rush 0.1 route : SPT < EDD < FIFO < SLACK   (5.09, 8.09)
+mtbf20  rush 0.2 none  : SPT < EDD < FIFO < SLACK   (5.13, 8.39)
+mtbf20  rush 0.2 route : SPT < EDD < FIFO < SLACK   (5.54, 8.42)
+
+Mean tardy % at 10% rush, none, sigma 0:
+none {'FIFO': np.float64(31.5), 'SPT': np.float64(14.1), 'EDD': np.float64(31.1), 'SLACK': np.float64(34.0)}
+mtbf40 {'FIFO': np.float64(57.0), 'SPT': np.float64(31.6), 'EDD': np.float64(57.9), 'SLACK': np.float64(59.9)}
+mtbf20 {'FIFO': np.float64(69.4), 'SPT': np.float64(43.2), 'EDD': np.float64(70.4), 'SLACK': np.float64(71.9)}

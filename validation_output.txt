@@ -1,0 +1,9 @@
+check                                  theory  simulated  95% half-width  pass
+M/M/1 mean flow time                   3.3333     3.2759          0.0661  yes
+M/M/1 utilisation                      0.7000     0.7006          0.0041  yes
+M/G/1 (gamma-2) mean flow time         2.7500     2.7536          0.0559  yes
+Availability MTBF 40 MTTR 4            0.9091     0.9106          0.0038  yes
+Effective load, none                   0.7000     0.7009          0.0058  yes
+Effective load, MTBF 40                0.7000     0.7005          0.0070  yes
+Effective load, MTBF 20                0.7000     0.6954          0.0074  yes
+ALL PASS

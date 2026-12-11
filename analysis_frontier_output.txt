@@ -1,0 +1,78 @@
+shops 30 seeds per shop [10]
+
+=== F1  held-out shops, noise 0.25, mean over 30 shops ===
+breakdown  mean_none  mean_mtbf40  mean_mtbf20  max_none  max_mtbf40  max_mtbf20
+rule                                                                            
+FIFO            1.82         5.91         8.90      23.9        46.6        55.6
+EDD             1.68         5.82         8.91      20.8        43.7        52.5
+SLACK           1.85         6.07         9.16      20.6        43.3        52.0
+CR              1.61         5.32         8.07      32.0        69.8        84.2
+SPT             1.07         3.33         5.08     100.6       166.6       185.7
+AGE0.02         1.06         3.35         5.12      85.8       130.9       139.9
+AGE0.05         1.07         3.52         5.42      66.5        94.9       101.1
+AGE0.1          1.09         3.87         6.04      48.5        69.4        76.3
+AGE0.2          1.18         4.38         6.86      34.3        54.4        62.8
+AGE0.5          1.38         5.04         7.79      25.4        47.5        56.5
+AGE1.0          1.54         5.41         8.28      23.8        46.4        55.5
+AGE2.0          1.66         5.65         8.58      23.5        46.4        55.4
+LIN_mean        1.03         3.29         5.07      93.9       150.2       163.3
+LIN_mix         1.05         4.03         6.39      38.7        56.4        62.2
+
+=== F2  paired differences across 30 held-out shops (Bonferroni m=18), negative = first is better ===
+breakdown        a     vs         metric    diff    hw a_better_in  decisive
+     none  LIN_mix    SPT mean_tardiness   -0.02  0.03       20/30     False
+     none  LIN_mix    SPT  max_tardiness  -61.87  9.25       30/30      True
+     none  LIN_mix    EDD mean_tardiness   -0.64  0.20       30/30      True
+     none  LIN_mix    EDD  max_tardiness   17.95  1.84        0/30      True
+     none  LIN_mix AGE0.1 mean_tardiness   -0.05  0.02       29/30      True
+     none  LIN_mix AGE0.1  max_tardiness   -9.76  1.67       30/30      True
+     none   AGE0.1    SPT mean_tardiness    0.02  0.02        9/30      True
+     none   AGE0.1    SPT  max_tardiness  -52.11  8.86       30/30      True
+     none   AGE0.1    EDD mean_tardiness   -0.59  0.20       30/30      True
+     none   AGE0.1    EDD  max_tardiness   27.72  2.25        0/30      True
+     none  LIN_mix    SPT              J   -1.88  0.25       30/30      True
+     none  LIN_mix    EDD              J   -0.10  0.20       17/30     False
+     none  LIN_mix AGE0.1              J   -0.34  0.06       30/30      True
+     none LIN_mean    SPT mean_tardiness   -0.04  0.01       30/30      True
+     none   AGE0.1    SPT              J   -1.54  0.25       30/30      True
+     none      SPT    EDD              J    1.78  0.23        0/30      True
+   mtbf40  LIN_mix    SPT mean_tardiness    0.71  0.18        0/30      True
+   mtbf40  LIN_mix    SPT  max_tardiness -110.26 17.44       30/30      True
+   mtbf40  LIN_mix    EDD mean_tardiness   -1.79  0.43       30/30      True
+   mtbf40  LIN_mix    EDD  max_tardiness   12.66  2.31        0/30      True
+   mtbf40  LIN_mix AGE0.1 mean_tardiness    0.16  0.04        0/30      True
+   mtbf40  LIN_mix AGE0.1  max_tardiness  -13.07  2.05       30/30      True
+   mtbf40   AGE0.1    SPT mean_tardiness    0.54  0.14        0/30      True
+   mtbf40   AGE0.1    SPT  max_tardiness  -97.19 17.49       30/30      True
+   mtbf40   AGE0.1    EDD mean_tardiness   -1.95  0.46       30/30      True
+   mtbf40   AGE0.1    EDD  max_tardiness   25.73  3.37        0/30      True
+   mtbf40  LIN_mix    SPT              J   -2.60  0.43       30/30      True
+   mtbf40  LIN_mix    EDD              J   -1.41  0.44       30/30      True
+   mtbf40  LIN_mix AGE0.1              J   -0.23  0.06       30/30      True
+   mtbf40 LIN_mean    SPT mean_tardiness   -0.04  0.01       28/30      True
+   mtbf40   AGE0.1    SPT              J   -2.37  0.44       30/30      True
+   mtbf40      SPT    EDD              J    1.19  0.62        4/30      True
+   mtbf20  LIN_mix    SPT mean_tardiness    1.31  0.28        0/30      True
+   mtbf20  LIN_mix    SPT  max_tardiness -123.53 16.63       30/30      True
+   mtbf20  LIN_mix    EDD mean_tardiness   -2.53  0.64       30/30      True
+   mtbf20  LIN_mix    EDD  max_tardiness    9.74  2.35        1/30      True
+   mtbf20  LIN_mix AGE0.1 mean_tardiness    0.35  0.07        0/30      True
+   mtbf20  LIN_mix AGE0.1  max_tardiness  -14.10  2.40       30/30      True
+   mtbf20   AGE0.1    SPT mean_tardiness    0.96  0.22        0/30      True
+   mtbf20   AGE0.1    SPT  max_tardiness -109.43 16.05       30/30      True
+   mtbf20   AGE0.1    EDD mean_tardiness   -2.88  0.69       30/30      True
+   mtbf20   AGE0.1    EDD  max_tardiness   23.84  2.79        0/30      True
+   mtbf20  LIN_mix    SPT              J   -2.40  0.44       30/30      True
+   mtbf20  LIN_mix    EDD              J   -2.24  0.68       30/30      True
+   mtbf20  LIN_mix AGE0.1              J   -0.07  0.07       24/30      True
+   mtbf20 LIN_mean    SPT mean_tardiness   -0.01  0.02       19/30     False
+   mtbf20   AGE0.1    SPT              J   -2.32  0.43       30/30      True
+   mtbf20      SPT    EDD              J    0.16  0.92       14/30     False
+
+Long-job (top third by work) mean tardiness, mean over shops:
+         none  mtbf40  mtbf20
+EDD      2.21    6.96   10.50
+SPT      2.38    6.42    9.38
+CR       2.18    7.31   11.11
+AGE0.1   2.28    6.43    9.58
+LIN_mix  2.03    6.02    9.07
